@@ -1,0 +1,44 @@
+Dereje Bogale Alemu
+Software Engineering Graduate | Web & Mobile App Developer
+
+[Adama City] | [0987883720] | [derejebogale707@gmail.com]
+
+Professional Summary
+A passionate and dedicated Software Engineering graduate from Adama Science and Technology University, equipped with strong skills in web development, mobile app development, and website design. Proficient in Java, Python, JavaScript, React, and Flutter with hands-on experience building full-stack applications through academic projects and personal initiatives. Adept at collaborating in team environments, following Agile methodologies, and delivering user-focused solutions. Eager to apply technical skills and creative problem-solving to develop innovative software that makes a difference.
+
+Education
+Bachelor of Science in Software Engineering
+Adama Science and Technology University, Adama
+*2021 - 2026*
+
+Graduated with a solid command of software engineering principles, from initial requirement analysis to deployment and maintenance.
+
+The rigorous curriculum sharpened my ability to write clean, efficient code and solve complex technical problems.
+
+Technical Skills
+Languages: Java, Python, JavaScript
+
+Frameworks & Libraries: React, Flutter
+
+Development: Web Developer, Mobile App Developer (Android/Flutter), Website Designer
+
+Core Concepts: Object-Oriented Programming, Full-Stack Web Development, SQL/NoSQL Databases, RESTful API Design, Version Control Systems
+
+Languages: English (Good), Amharic (Good), Oromo (Beginner)
+
+Experience
+Web Developer Freelancer | Adama
+*2024 - Present*
+
+Design and develop responsive websites and web applications for local clients.
+
+Apply full-stack development skills to build and maintain dynamic web solutions.
+
+Manage all aspects of the development process, from client consultation to deployment.
+
+Projects & Highlights
+Full-Stack Development: Built comprehensive web applications integrating front-end frameworks with back-end databases.
+
+Mobile App Development: Developed cross-platform mobile applications using Flutter.
+
+API Design: Created and implemented RESTful APIs for seamless data communication between server and client.
