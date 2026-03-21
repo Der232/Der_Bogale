@@ -13,6 +13,7 @@ export interface IStorage {
   getProjects(): Promise<Project[]>;
   getExperiences(): Promise<Experience[]>;
   createMessage(message: InsertMessage): Promise<Message>;
+  getMessages(): Promise<Message[]>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -30,6 +31,10 @@ export class DatabaseStorage implements IStorage {
       .values(insertMessage)
       .returning();
     return message;
+  }
+
+  async getMessages(): Promise<Message[]> {
+    return await db.select().from(messages).orderBy(messages.createdAt);
   }
 }
 

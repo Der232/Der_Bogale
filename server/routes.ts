@@ -34,6 +34,11 @@ export async function registerRoutes(
     }
   });
 
+  app.get("/api/admin/messages", async (req, res) => {
+    const list = await storage.getMessages();
+    res.json(list);
+  });
+
   // Seed database if empty
   seedDatabase().catch(console.error);
 
